@@ -1,0 +1,1 @@
+<article class="card job"><div class="companyicon"><%=j.company.slice(0,2).toUpperCase()%></div><span class="tag"><%=j.type%></span><h3><%=j.title%></h3><p><%=j.company%> · <%=j.location%></p><strong>₦<%=Number(j.salary).toLocaleString('en-NG')%><small> / month</small></strong><a class="outline" href="/jobs/<%=j.id%>">View details →</a></article>
